@@ -1,0 +1,28 @@
+﻿{
+    "version":  {
+                    "major":  1,
+                    "minor":  5,
+                    "patch":  0,
+                    "prerelease":  "",
+                    "buildmetadata":  "",
+                    "full":  "1.5.0"
+                },
+    "build":  {
+                  "number":  36,
+                  "date":  "2026-12-05",
+                  "time":  "18:13:10",
+                  "timestamp":  "2026-12-05T18:13:10Z",
+                  "year":  2026,
+                  "month":  12,
+                  "day":  5,
+                  "hour":  18,
+                  "minute":  13,
+                  "second":  10
+              },
+    "git":  {
+                "commit":  "b60d2cb79530c11551d2c1464f4228d1ebd2756e",
+                "commitShort":  "b60d2cb",
+                "branch":  "main",
+                "tag":  "v1.4.0"
+            }
+}
